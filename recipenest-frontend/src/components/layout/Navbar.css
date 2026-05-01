@@ -1,0 +1,125 @@
+.navbar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  background: var(--bg-overlay);
+  border-bottom: 1px solid var(--border-subtle);
+  z-index: 20;
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+}
+
+.navbar-inner {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 14px;
+  min-height: 70px;
+}
+
+.brand {
+  color: var(--clr-primary);
+  font-size: 1.2rem;
+  font-weight: 700;
+  letter-spacing: 0.2px;
+}
+
+.nav-links {
+  display: flex;
+  gap: 18px;
+}
+
+.nav-links a {
+  color: var(--txt-body);
+  font-size: 0.9rem;
+  padding: 6px 12px;
+  border-radius: var(--radius-sm);
+  transition: background 0.2s cubic-bezier(0.22, 1, 0.36, 1), color 0.2s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.nav-links a:hover {
+  background: var(--bg-card-hover);
+  color: var(--txt-heading);
+}
+
+.user-actions {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  position: relative;
+}
+
+.profile-link {
+  font-weight: 600;
+  color: var(--txt-heading);
+}
+
+.icon-btn {
+  border: 1px solid var(--border-subtle);
+  background: var(--bg-card);
+  color: var(--txt-heading);
+  border-radius: 10px;
+  width: 36px;
+  height: 36px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+}
+
+.notify-wrap {
+  position: relative;
+}
+
+.badge {
+  position: absolute;
+  right: -5px;
+  top: -5px;
+  background: #e11d48;
+  color: var(--txt-heading);
+  font-size: 11px;
+  min-width: 18px;
+  padding: 0 4px;
+  border-radius: 10px;
+}
+
+.notify-dropdown {
+  position: absolute;
+  right: 0;
+  top: calc(100% + 10px);
+  width: 320px;
+  z-index: 30;
+  max-height: 360px;
+  overflow-y: auto;
+}
+
+.notify-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.notify-item {
+  border-top: 1px solid var(--border-subtle);
+  padding-top: 8px;
+  margin-top: 8px;
+}
+
+.notify-item.unread p {
+  color: var(--txt-heading);
+  font-weight: 600;
+}
+
+@media (max-width: 820px) {
+  .navbar-inner {
+    flex-wrap: wrap;
+    padding: 10px 0;
+  }
+  .nav-links {
+    width: 100%;
+    order: 3;
+    overflow-x: auto;
+    padding-bottom: 4px;
+  }
+}

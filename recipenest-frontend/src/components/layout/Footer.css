@@ -1,0 +1,23 @@
+.footer {
+  background: var(--bg-section-alt);
+  color: var(--txt-heading);
+  padding: 34px 20px;
+  margin-top: 24px;
+  border-top: 1px solid var(--border-subtle);
+}
+
+.footer-grid {
+  display: grid;
+  gap: 20px;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+}
+
+.footer h4 {
+  margin: 0 0 6px;
+  color: var(--clr-primary);
+}
+
+.footer p {
+  color: var(--txt-muted);
+  margin-top: 8px;
+}

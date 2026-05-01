@@ -1,0 +1,17 @@
+<svg width="1200" height="800" viewBox="0 0 1200 800" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="plateBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#fff8ef" />
+      <stop offset="100%" stop-color="#ffe0bf" />
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="800" fill="url(#plateBg)" />
+  <circle cx="600" cy="400" r="260" fill="#eceaf8" stroke="#fdba74" stroke-width="18" />
+  <circle cx="600" cy="400" r="165" fill="#fef3c7" />
+  <rect x="500" y="320" width="200" height="36" rx="18" fill="#f59e0b" fill-opacity="0.75" />
+  <rect x="470" y="390" width="260" height="30" rx="15" fill="#e85d04" fill-opacity="0.65" />
+  <rect x="520" y="450" width="160" height="28" rx="14" fill="#84cc16" fill-opacity="0.7" />
+  <text x="600" y="680" text-anchor="middle" font-size="44" font-family="Segoe UI, Arial, sans-serif" fill="#9a3412">
+    Recipe Nest
+  </text>
+</svg>
